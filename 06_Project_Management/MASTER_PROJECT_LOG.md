@@ -71,3 +71,60 @@ Begin Nordex company research using reliable public and official sources.
 - Update this log after every major milestone.
 - Commit and push completed work regularly.
 - Clearly identify the project as an independent portfolio project, not an official Nordex product.
+
+## Day 1 — Excel Data Preparation Milestone
+
+### Project Status
+
+Excel data preparation and structural validation completed.
+
+### Workbook
+
+03_Excel/Nordex_Wind_Intelligence_Dataset.xlsx
+
+### Original Worksheets
+
+- Company_Facts
+- Turbine_Models
+- Projects
+- Innovations
+- Sources
+
+### Cleaned Worksheets
+
+- Clean_Company_Facts
+- Clean_Turbine_Models
+- Clean_Projects
+- Clean_Innovations
+- Clean_Sources
+
+### Validation Worksheet
+
+- Data_Quality_Checks
+
+### Verified Results
+
+- Five cleaned datasets.
+- 56 total records.
+- Zero row-count differences.
+- Zero unmatched Source_IDs.
+- All ten displayed validation statuses passed.
+
+### Technical Decisions
+
+- Preserve existing worksheet, table and query names.
+- Maintain separation between raw and cleaned datasets.
+- Use worksheet-based formulas for validation.
+- Extend validation ranges when additional records are introduced.
+- Maintain traceability through Source_ID references.
+
+### Next Phase — Day 2
+
+1. Review source accuracy and dataset limitations.
+2. Set up Power BI Desktop.
+3. Import the five cleaned datasets.
+4. Create data model relationships.
+5. Develop DAX measures.
+6. Begin dashboard development.
+
+The Nordex Wind Intelligence Hub is an independent portfolio project and is not an official Nordex product.
