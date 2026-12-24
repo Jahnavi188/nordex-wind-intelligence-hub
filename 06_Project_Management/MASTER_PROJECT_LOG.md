@@ -128,3 +128,64 @@ Excel data preparation and structural validation completed.
 6. Begin dashboard development.
 
 The Nordex Wind Intelligence Hub is an independent portfolio project and is not an official Nordex product.
+
+---
+
+## Day 2 — Power BI Dashboard Development Milestone
+
+### Status
+
+Core dashboard development and interaction testing completed.
+
+### Completed Deliverables
+
+- Power BI data model with five cleaned datasets.
+- Four active many-to-one relationships with single-direction filtering.
+- Thirteen DAX measures.
+- Three interactive report pages:
+  - Global Wind Intelligence
+  - Turbine Technology Explorer
+  - Project & Innovation Radar
+- KPI cards, comparison charts, slicers and technical specifications tables.
+- Consistent report branding and navigation.
+- Dashboard interaction testing.
+
+### Power BI Table Names
+
+- qCompanyFacts_Clean
+- qTurbineModels_Clean
+- qProjects_Clean
+- qInnovations_Clean
+- qSorces_Clean
+
+Existing table names have been preserved to maintain consistency and avoid breaking dependencies.
+
+### Key Results
+
+- Revenue YoY growth: 3.49%.
+- Annual installation YoY growth: 15.39%.
+- Four selected turbine models.
+- Seven selected announced projects.
+- Total announced project capacity: 583.7 MW.
+- Two selected project markets.
+- Six selected innovation records.
+
+### Scope Decisions
+
+Country-level announced project capacity is visualized instead of historical geographical installation coverage because country-level installation data is unavailable in the current dataset.
+
+Incomplete technical specifications and unavailable project categories have not been fabricated.
+
+### Current Deliverable
+
+04_PowerBI/Nordex_Wind_Intelligence_Hub.pbix
+
+### Day 3 — Presentation and Application
+
+1. Create four professional PowerPoint slides.
+2. Export dashboard screenshots.
+3. Complete GitHub README and project documentation.
+4. Update CV with the independent portfolio project.
+5. Prepare a tailored Nordex cover letter.
+
+The original three-day project roadmap remains unchanged.
